@@ -1,5 +1,7 @@
 # samuel-python-cosine-sim
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/AvalancheHQ/samuel-wizard-e2e-2026-07-17-cod3178-3135?utm_source=badge)
+
 A pure-Python cosine similarity search.
 
 ```bash
